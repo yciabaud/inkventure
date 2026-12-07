@@ -7,21 +7,21 @@
     "twine"
   ],
   "counts": {
-    "kept": 3044,
+    "kept": 3048,
     "dropped": {
-      "unsupported-format": 1381,
+      "unsupported-format": 1389,
       "story-does-not-open": 72,
-      "adult-content": 161,
-      "unreadable-host": 478,
+      "adult-content": 162,
+      "unreadable-host": 481,
       "no-game-file": 13,
-      "no-ink-story": 34,
+      "no-ink-story": 37,
       "insecure-url": 274,
       "compressed-no-primary": 19
     },
     "formats": {
-      "zcode": 1630,
-      "glulx": 728,
-      "twine": 1093,
+      "zcode": 1631,
+      "glulx": 729,
+      "twine": 1098,
       "ink": 71
     },
     "pictures": {
@@ -645,7 +645,7 @@
       "tuid": "1nq406bvn2ufe9xi",
       "title": "Horny Game",
       "reason": "adult-content",
-      "detail": "erotic"
+      "detail": "Erotic"
     },
     {
       "tuid": "1own7ml87pz7imgc",
@@ -1763,6 +1763,12 @@
       "detail": "https://rcveeder.net/mudwarriors/mudwarriors.gblorb"
     },
     {
+      "tuid": "45u2z8uod05ob4p6",
+      "title": "Seven Dials Burning",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "4605bfjx4jnhyjo2",
       "title": "The Dark sorceror",
       "reason": "unsupported-format",
@@ -1982,7 +1988,7 @@
       "tuid": "4nijlgs7taq39vim",
       "title": "The Big Mama",
       "reason": "adult-content",
-      "detail": "Sexual Content"
+      "detail": "sexual content"
     },
     {
       "tuid": "4nmfygd7dcbh4x1c",
@@ -2447,6 +2453,12 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "5rlojd2o8pakr8a0",
+      "title": "Short of Sushi",
+      "reason": "insecure-url",
+      "detail": "http://plover.net/~tale/shortof.z5"
+    },
+    {
       "tuid": "5s2tvx486r98n7mq",
       "title": "Warriors and Dragons",
       "reason": "unsupported-format",
@@ -2553,6 +2565,12 @@
       "title": "The Barber of Sadville",
       "reason": "unreadable-host",
       "detail": "https://github.com/Leettyun/OOZELUMNY/raw/master/story-files/Barber.z5"
+    },
+    {
+      "tuid": "62yelfzeqgua3xqz",
+      "title": "Llamageddon",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
     },
     {
       "tuid": "63b8h4eak3po8kdf",
@@ -2667,6 +2685,12 @@
       "title": "The Man Who Calls The Shots",
       "reason": "unreadable-host",
       "detail": "https://www.athleticarcade.com/interactivefiction/themanwhocallstheshots/index.html"
+    },
+    {
+      "tuid": "6b195e5cwskkvr2o",
+      "title": "subVegas",
+      "reason": "unreadable-host",
+      "detail": "https://joelt.com/subvegas.html"
     },
     {
       "tuid": "6bc1tdt0r14k8xa4",
@@ -3093,6 +3117,12 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "79cn771spesn2t7n",
+      "title": "It Runs In The Blood",
+      "reason": "adult-content",
+      "detail": "Erotic"
+    },
+    {
       "tuid": "79f1ic623cvxtpio",
       "title": "Cat Simulator 2016",
       "reason": "unsupported-format",
@@ -3359,8 +3389,8 @@
     {
       "tuid": "7t6bcdrkbrs9r1de",
       "title": "Faute De Servo",
-      "reason": "insecure-url",
-      "detail": "http://www.fiction-interactive.fr/fi/tana-ostrova/faute-de-servo/Faute%20De%20Servo.gblorb"
+      "reason": "unreadable-host",
+      "detail": "https://www.fiction-interactive.fr/fi/tana-ostrova/faute-de-servo/Faute%20De%20Servo.gblorb"
     },
     {
       "tuid": "7tjsva6mfdkroh5z",
@@ -3535,6 +3565,12 @@
       "title": "Yesterday, You Saved the World",
       "reason": "insecure-url",
       "detail": "http://astriddalmady.com/savedtheworld.html"
+    },
+    {
+      "tuid": "85gxyybfmqzo9rve",
+      "title": "First Steam",
+      "reason": "no-ink-story",
+      "detail": "https://divelux.github.io/first-steam/"
     },
     {
       "tuid": "85kqi4y7k6mtot40",
@@ -3748,6 +3784,12 @@
     {
       "tuid": "8kp4ynmrwavg89m0",
       "title": "10 Lost Boys",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
+      "tuid": "8kqozq3uz3zbrr2i",
+      "title": "Tales from the Road",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
     },
@@ -5030,6 +5072,12 @@
       "detail": "https://github.com/ricpelo/alien/releases/download/180720/Alien_EE_180720.zip"
     },
     {
+      "tuid": "bti2x9n6vhgglzyu",
+      "title": "the driver I found in the wreckage",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "btqc4oz9gsclu7on",
       "title": "Love is Zero",
       "reason": "unsupported-format",
@@ -5832,6 +5880,12 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "e57st40aoyw4nnbo",
+      "title": "Penny Palabras: Phantom Threads",
+      "reason": "no-ink-story",
+      "detail": "https://gamejolt.com/games/do-you-believe-in-ghosts/1122598"
+    },
+    {
       "tuid": "e5gghtqz12o0yhvg",
       "title": "Shanidar, Safe Return",
       "reason": "unsupported-format",
@@ -5913,7 +5967,7 @@
       "tuid": "ed9w1m9dyz0y15z7",
       "title": "One Girl",
       "reason": "adult-content",
-      "detail": "sexual content"
+      "detail": "Sexual Content"
     },
     {
       "tuid": "edyou1ocfvvg1io6",
@@ -6594,12 +6648,6 @@
       "detail": "https://the-intercept-from-inkle.netlify.app/%E6%8B%A6%E6%88%AA.js"
     },
     {
-      "tuid": "g6ciaoptwj80i29n",
-      "title": "Pepe and the Balloon v 1.0",
-      "reason": "unreadable-host",
-      "detail": "https://anilkumarbheemaiah.weebly.com/uploads/1/0/5/1/105161743/pepe_and_the_balloon.html"
-    },
-    {
       "tuid": "g6h1glu4zeds6sec",
       "title": "Ragnarok: Twilight of the Gods",
       "reason": "story-does-not-open",
@@ -6980,6 +7028,12 @@
     {
       "tuid": "gxdopbn2hns0qn7i",
       "title": "Odd Door Out",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
+      "tuid": "gxlkh7knejd1dtsq",
+      "title": "Rose and Red",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
     },
@@ -7614,10 +7668,22 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "iowg5yp13r3yavci",
+      "title": "Patrick",
+      "reason": "unreadable-host",
+      "detail": "https://correlatedcontents.com/misc/Patrick/Patrick.html"
+    },
+    {
       "tuid": "iqd5c2o6wvo1d4a7",
       "title": "Chesstopia",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
+    },
+    {
+      "tuid": "iqd74jxyia7nm5zv",
+      "title": "糟了！我只是来恋综修网线的 (Oops! I'm Just Here to Fix the Wi-Fi)",
+      "reason": "no-ink-story",
+      "detail": "https://oopswifi.github.io/?ref=ifdb"
     },
     {
       "tuid": "iqj8wscjxu6pwb3i",
@@ -7804,6 +7870,12 @@
       "title": "Dominion of Darkness",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
+    },
+    {
+      "tuid": "j9e6cd2cyujg77xd",
+      "title": "Tower of the Blood Lord",
+      "reason": "unreadable-host",
+      "detail": "https://correlatedcontents.com/misc/Tower.html"
     },
     {
       "tuid": "jacofef8356pyl1i",
@@ -8963,6 +9035,12 @@
       "detail": "http://mrgan.com/out-line/out-line.html"
     },
     {
+      "tuid": "lxxciz7517pl3kxc",
+      "title": "陶瓷·不锈钢·神经递质 | Ceramic · Stainless Steel · Neurotransmitter",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "lys4k6yvgtg078vo",
       "title": "The Story is a Room",
       "reason": "unreadable-host",
@@ -9642,7 +9720,7 @@
       "tuid": "nfu2uyphhtwwfarj",
       "title": "Draw Everything You See That's Mine and Yours",
       "reason": "adult-content",
-      "detail": "sexual content"
+      "detail": "Sexual Content"
     },
     {
       "tuid": "nfylt32grtg6m993",
@@ -10045,6 +10123,12 @@
       "title": "A Serviço de Ganga Zumba",
       "reason": "unreadable-host",
       "detail": "https://caoseamor.neocities.org/A%20Servi%C3%A7o%20de%20Ganga%20Zumba.html"
+    },
+    {
+      "tuid": "oevui7tadq2gjneu",
+      "title": "Il turno di nessuno",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
     },
     {
       "tuid": "of1ej458mb7oz8lb",
@@ -10766,12 +10850,6 @@
       "detail": "https://v6p9d9t4.ssl.hwcdn.net/html/1746418/Release/When%20He%20Died.gblorb"
     },
     {
-      "tuid": "q2w2w1l1n3mxiyu2",
-      "title": "A Primer On The Capture And Identification Of The Little Folk Of Myth And Legend",
-      "reason": "unsupported-format",
-      "detail": "hypertextgame"
-    },
-    {
       "tuid": "q37lpxlf9rbl7wsr",
       "title": "Evanescent Eclipse",
       "reason": "unsupported-format",
@@ -11124,6 +11202,12 @@
       "title": "Die schwarze Lilie",
       "reason": "insecure-url",
       "detail": "http://forum.ifzentrale.de/pub/ifGP/2015/lilie.zip"
+    },
+    {
+      "tuid": "r0ts9t5dsyqtpsr0",
+      "title": "The Spirit of Garmon",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
     },
     {
       "tuid": "r1ayxo348ij7uk8p",
@@ -11873,7 +11957,7 @@
       "tuid": "sxf6c25bwme74cw9",
       "title": "Jump",
       "reason": "adult-content",
-      "detail": "sexual content"
+      "detail": "Sexual Content"
     },
     {
       "tuid": "syoyc3rd9l6y7ftv",
@@ -12284,6 +12368,12 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "tv4h3ebo2s7ursx9",
+      "title": "Xyqzthreono",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "twh2vdqbb0hoakn",
       "title": "A Knight's Quest",
       "reason": "unreadable-host",
@@ -12470,12 +12560,6 @@
       "detail": "sexual content"
     },
     {
-      "tuid": "uartkjymc7r33aug",
-      "title": "The Cardiff Giant",
-      "reason": "unsupported-format",
-      "detail": "storyfile"
-    },
-    {
       "tuid": "ubbb5k68khq6bsh6",
       "title": "Trigaea",
       "reason": "unsupported-format",
@@ -12508,6 +12592,12 @@
     {
       "tuid": "uh3rnefuey24nse9",
       "title": "Alphonsine est dans la panade",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
+      "tuid": "uiavfo4ak1t77jky",
+      "title": "The Producer Will Fix It",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
     },
@@ -13659,7 +13749,7 @@
       "tuid": "xf5y04yekcrqtnc",
       "title": "Toby's Nose",
       "reason": "adult-content",
-      "detail": "Sexual Content"
+      "detail": "sexual content"
     },
     {
       "tuid": "xfd9ja2ii1smfmys",
@@ -14448,6 +14538,12 @@
       "detail": "storyfile"
     },
     {
+      "tuid": "z7i6nln840oqkam2",
+      "title": "The Second Sight: Dead Reckoning",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "z7oy33j3txzr4r8",
       "title": "Mazurka - A Ghost in Italy",
       "reason": "unsupported-format",
@@ -14668,12 +14764,6 @@
       "title": "The Fixer",
       "reason": "adult-content",
       "detail": "sexual content"
-    },
-    {
-      "tuid": "zsxjgzdyt2acf3xi",
-      "title": "Driftmark",
-      "reason": "unsupported-format",
-      "detail": "hypertextgame"
     },
     {
       "tuid": "zt0l1sdc2fd216f9",
