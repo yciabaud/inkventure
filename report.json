@@ -9,12 +9,12 @@
   "counts": {
     "kept": 3048,
     "dropped": {
-      "unsupported-format": 1389,
+      "unsupported-format": 1390,
       "story-does-not-open": 72,
       "adult-content": 162,
       "unreadable-host": 481,
-      "no-game-file": 13,
-      "no-ink-story": 37,
+      "no-game-file": 14,
+      "no-ink-story": 25,
       "insecure-url": 274,
       "compressed-no-primary": 19
     },
@@ -801,12 +801,6 @@
       "title": "A Place of Infinite Beauty",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
-    },
-    {
-      "tuid": "20eqhma9wkwvmcep",
-      "title": "The Lighthouse Keeper",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/horror-lighthouse?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_lighthouse_keeper"
     },
     {
       "tuid": "20f753czrlhoorfh",
@@ -1739,12 +1733,6 @@
       "detail": "hypertextgame"
     },
     {
-      "tuid": "45lras3amitckx2a",
-      "title": "The Perfect Score",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/heist-perfectheist?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_perfect_score"
-    },
-    {
       "tuid": "45rchefs13frj99i",
       "title": "Never After",
       "reason": "unsupported-format",
@@ -2391,12 +2379,6 @@
       "title": "Balladomat",
       "reason": "compressed-no-primary",
       "detail": "http://www.edlbauer.de/textadventures/balladomat/ballado.zip"
-    },
-    {
-      "tuid": "5mj2ydbh5rfi2u87",
-      "title": "Night Shift",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/comedy-nightshift?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=night_shift"
     },
     {
       "tuid": "5n5wxoq3tz0yz2ri",
@@ -5880,12 +5862,6 @@
       "detail": "hypertextgame"
     },
     {
-      "tuid": "e57st40aoyw4nnbo",
-      "title": "Penny Palabras: Phantom Threads",
-      "reason": "no-ink-story",
-      "detail": "https://gamejolt.com/games/do-you-believe-in-ghosts/1122598"
-    },
-    {
       "tuid": "e5gghtqz12o0yhvg",
       "title": "Shanidar, Safe Return",
       "reason": "unsupported-format",
@@ -7278,6 +7254,11 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "hivi6oxmvi0hvfcc",
+      "title": "Panoply of D-struction at The Undertow",
+      "reason": "no-game-file"
+    },
+    {
       "tuid": "hk5i3o96fibuhwts",
       "title": "Detective Clean",
       "reason": "unsupported-format",
@@ -7680,12 +7661,6 @@
       "detail": "hypertextgame"
     },
     {
-      "tuid": "iqd74jxyia7nm5zv",
-      "title": "糟了！我只是来恋综修网线的 (Oops! I'm Just Here to Fix the Wi-Fi)",
-      "reason": "no-ink-story",
-      "detail": "https://oopswifi.github.io/?ref=ifdb"
-    },
-    {
       "tuid": "iqj8wscjxu6pwb3i",
       "title": "Un foyer étudiant",
       "reason": "unsupported-format",
@@ -7696,12 +7671,6 @@
       "title": "Lazy Jones e Il Sottomarino Giallo",
       "reason": "insecure-url",
       "detail": "http://www.avvtestuali.altervista.org/scarica/SottomarinoGiallo.zip"
-    },
-    {
-      "tuid": "ir05zg4gv8z3m5q9",
-      "title": "The Report",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/drama-whistleblower?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_report"
     },
     {
       "tuid": "ircyrh8j1bj3zq8w",
@@ -10125,12 +10094,6 @@
       "detail": "https://caoseamor.neocities.org/A%20Servi%C3%A7o%20de%20Ganga%20Zumba.html"
     },
     {
-      "tuid": "oevui7tadq2gjneu",
-      "title": "Il turno di nessuno",
-      "reason": "unsupported-format",
-      "detail": "hypertextgame"
-    },
-    {
       "tuid": "of1ej458mb7oz8lb",
       "title": "Breathless at CEH: A curious case of Christmas party",
       "reason": "unsupported-format",
@@ -11184,12 +11147,6 @@
       "title": "Negotiation",
       "reason": "unreadable-host",
       "detail": "https://philome.la/sexartpolitics/negotiation/play/index.html"
-    },
-    {
-      "tuid": "qylyog0aso4g2bs4",
-      "title": "Nemesis Protocol",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/scifi-nemesis?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=nemesis_protocol"
     },
     {
       "tuid": "qz81xw352hlhrevj",
@@ -12266,12 +12223,6 @@
       "detail": "https://poppelyang.github.io/sleeptight/"
     },
     {
-      "tuid": "tlxhe33nqalemz5n",
-      "title": "The Last Train",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/mystery-lasttrain?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=catalogo_bilingue_202611&utm_content=last_train_en"
-    },
-    {
       "tuid": "tm4gyzvk4kjcfi",
       "title": "Aquarium",
       "reason": "unsupported-format",
@@ -12414,12 +12365,6 @@
       "title": "> by @",
       "reason": "unreadable-host",
       "detail": "https://web.archive.org/web/20210226220618id_/http://templaro.com/games/greater-than-by-at-sign.zblorb"
-    },
-    {
-      "tuid": "tyvagb75y0tc09wg",
-      "title": "What Remains",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/survival-whatremains?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=what_remains"
     },
     {
       "tuid": "tz5zzqtyclunasfl",
@@ -13236,6 +13181,12 @@
       "detail": "hypertextgame"
     },
     {
+      "tuid": "w7run3ln6uxd69tl",
+      "title": "Sergeant Guffy's Day",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
       "tuid": "w7t7jkqk458b8ssv",
       "title": "The Forgotten Pyramid",
       "reason": "insecure-url",
@@ -13306,12 +13257,6 @@
       "title": "Mayor Mystery",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
-    },
-    {
-      "tuid": "wcvfaidnxm9oxp21",
-      "title": "The Last Witness",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/noir-lastwitness?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_last_witness"
     },
     {
       "tuid": "wd2uqfej83jo5yj7",
@@ -13474,12 +13419,6 @@
       "title": "The Group",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
-    },
-    {
-      "tuid": "wqlwova2myi083zm",
-      "title": "The Broken Crown",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/fantasy-epic?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_broken_crown"
     },
     {
       "tuid": "wqsmrahzozosu3r",
@@ -14120,6 +14059,12 @@
     {
       "tuid": "yb0p6ia64q36b974",
       "title": "Armando the Bardo",
+      "reason": "unsupported-format",
+      "detail": "hypertextgame"
+    },
+    {
+      "tuid": "ybcdincwuoomexxm",
+      "title": "The Forest God's Bride",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
     },
@@ -14830,12 +14775,6 @@
       "title": "Matar al dragón",
       "reason": "unsupported-format",
       "detail": "hypertextgame"
-    },
-    {
-      "tuid": "zyhxp43j3nhvqk4p",
-      "title": "The Same Night",
-      "reason": "no-ink-story",
-      "detail": "https://aventurasapp.com/s/time-loop-samenight?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_same_night"
     },
     {
       "tuid": "zz6i7irfr70nvp7a",

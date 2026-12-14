@@ -39,50 +39,6 @@
     "checked": "2026-10-19T09:53:54.944Z",
     "detail": "no ink story"
   },
-  "https://aventurasapp.com/s/comedy-nightshift?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=night_shift": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "HTTP 403"
-  },
-  "https://aventurasapp.com/s/drama-whistleblower?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_report": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/fantasy-epic?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_broken_crown": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/heist-perfectheist?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_perfect_score": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/horror-lighthouse?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_lighthouse_keeper": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/mystery-lasttrain?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=catalogo_bilingue_202611&utm_content=last_train_en": {
-    "checked": "2026-11-23T14:38:16.748Z",
-    "detail": "HTTP 403"
-  },
-  "https://aventurasapp.com/s/mystery-lasttrain?lang=es&utm_source=ifdb&utm_medium=directory&utm_campaign=catalogo_bilingue_202611&utm_content=last_train_es": {
-    "checked": "2026-11-23T14:38:16.748Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/noir-lastwitness?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_last_witness": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/scifi-nemesis?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=nemesis_protocol": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/survival-whatremains?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=what_remains": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
-  "https://aventurasapp.com/s/time-loop-samenight?lang=en&utm_source=ifdb&utm_medium=directory&utm_campaign=ifdb_listings_2026&utm_content=the_same_night": {
-    "checked": "2026-10-01T20:31:00.479Z",
-    "detail": "no ink story"
-  },
   "https://boni1921.github.io/ink-one/": {
     "checked": "2026-10-01T20:31:00.479Z",
     "story": "https://boni1921.github.io/ink-one/christmas.js"
@@ -92,10 +48,6 @@
     "detail": "HTTP 404"
   },
   "https://divelux.github.io/first-steam/": {
-    "checked": "2026-12-07T15:57:56.992Z",
-    "detail": "no ink story"
-  },
-  "https://gamejolt.com/games/do-you-believe-in-ghosts/1122598": {
     "checked": "2026-12-07T15:57:56.992Z",
     "detail": "no ink story"
   },
@@ -310,18 +262,6 @@
   "https://musing-lalande-ef8a0d.netlify.app/": {
     "checked": "2026-10-01T20:31:00.479Z",
     "story": "https://musing-lalande-ef8a0d.netlify.app/Untitled.js"
-  },
-  "https://oopswifi.github.io/?ref=ifdb": {
-    "checked": "2026-12-07T15:57:56.992Z",
-    "detail": "no ink story"
-  },
-  "https://oopswifi.github.io/about-en.html?ref=ifdb": {
-    "checked": "2026-12-07T15:57:56.992Z",
-    "detail": "no ink story"
-  },
-  "https://oopswifi.github.io/press.html": {
-    "checked": "2026-12-07T15:57:56.992Z",
-    "detail": "no ink story"
   },
   "https://plover.net/~davidw/sol/d/detec23.html": {
     "checked": "2026-10-01T20:31:00.479Z",
