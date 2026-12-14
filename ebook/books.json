@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-07T16:13:16.677Z",
+  "built": "2026-12-14T20:56:29.970Z",
   "commit": "d0451994da50580162ed478becb62282d41481fe",
   "books": [
     {
@@ -7,15 +7,15 @@
       "format": "epub",
       "file": "inkventure-en.epub",
       "size": 545984,
-      "built": "2026-12-07T16:13:16.677Z",
+      "built": "2026-12-14T20:56:29.970Z",
       "commit": "d0451994da50580162ed478becb62282d41481fe"
     },
     {
       "locale": "en",
       "format": "azw3",
       "file": "inkventure-en.azw3",
-      "size": 1166006,
-      "built": "2026-12-07T16:13:16.677Z",
+      "size": 1166012,
+      "built": "2026-12-14T20:56:29.970Z",
       "commit": "d0451994da50580162ed478becb62282d41481fe"
     },
     {
@@ -23,15 +23,15 @@
       "format": "epub",
       "file": "inkventure-fr.epub",
       "size": 422174,
-      "built": "2026-12-07T16:13:16.677Z",
+      "built": "2026-12-14T20:56:29.970Z",
       "commit": "d0451994da50580162ed478becb62282d41481fe"
     },
     {
       "locale": "fr",
       "format": "azw3",
       "file": "inkventure-fr.azw3",
-      "size": 1378676,
-      "built": "2026-12-07T16:13:16.677Z",
+      "size": 1378662,
+      "built": "2026-12-14T20:56:29.970Z",
       "commit": "d0451994da50580162ed478becb62282d41481fe"
     }
   ],
